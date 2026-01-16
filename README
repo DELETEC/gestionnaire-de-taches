@@ -1,0 +1,37 @@
+## Lancer le projet
+
+Démarrez le conteneur et le serveur :
+
+```bash
+docker compose up --build
+
+```
+Accédez l'application à l'adresse :
+http://localhost:8000
+
+
+## Votre mission
+
+Nous souhaitons ajouter une fonctionnalité simple de gestion de tâches au projet.
+
+## Objectif :
+
+Permettre aux utilisateurs de créer, consulter, mettre à jour et supprimer des tâches via une API.
+
+Afficher ces tâches sur le frontend existant pour que l’utilisateur puisse les consulter et interagir avec elles.
+
+Organiser le code de façon maintenable et facilement extensible pour l’avenir.
+
+Gérer les éventuelles situations particulières que vous jugez pertinentes (par exemple : données invalides).
+
+Documenter votre travail afin qu’un autre développeur comprenne comment utiliser la nouvelle fonctionnalité.
+
+## Remarques :
+
+Vous êtes libre de décider de la structure des modèles, des vues et de l’API.
+
+Vous pouvez utiliser tous les outils Django ou frontend que vous jugez appropriés.
+
+Il n’existe pas une seule “bonne” manière de faire — nous sommes surtout intéressés par votre façon d’aborder le problème.
+
+N’hésitez pas à poser des questions si quelque chose n’est pas clair.
